@@ -278,7 +278,7 @@ export default function App() {
         </div>
 
         <motion.a 
-          href="https://wa.me/62641800889?text=Hello%20Rudransh%2C%20I%20want%20to%20work%20with%20you."
+          href="https://wa.me/6264180889?text=Hello%20Rudransh%2C%20I%20want%20to%20work%20with%20you."
           target="_blank"
           rel="noopener noreferrer"
           initial={{ opacity: 0, x: 20 }}
@@ -321,7 +321,7 @@ export default function App() {
                 </a>
               ))}
               <motion.a 
-                href="https://wa.me/62641800889?text=Hello%20Rudransh%2C%20I%20want%20to%20work%20with%20you."
+                href="https://wa.me/6264180889?text=Hello%20Rudransh%2C%20I%20want%20to%20work%20with%20you."
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.1 }}
